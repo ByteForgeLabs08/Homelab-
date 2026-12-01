@@ -1,6 +1,6 @@
 services:
   web:
-    image: nginx
+    image: nginx:${NGINX_VERSION:-1.31}
     container_name: ${CONTAINER_NAME}
     ports:
       - "${WEB_PORT}:80"
