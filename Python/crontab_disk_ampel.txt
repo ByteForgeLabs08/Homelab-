@@ -22,4 +22,7 @@
 # 
 # m h  dom mon dow   command
 @reboot sleep 60 && /usr/bin/python3 /home/elenaadmin/python-lab/fisi_disk_ampel.py >> /home/elenaadmin/logs/disk_ampel.log 2>&1
+#Festplatten-Ampel: nach Start und täglich 12:00
 0 12 * * * /usr/bin/python3 /home/elenaadmin/python-lab/fisi_disk_ampel.py >> /home/elenaadmin/logs/disk_ampel.log 2>&1
+#DB-Dump fisi-db01: täglich 12:05, vor Veeam 12:15
+5 12 * * * /home/elenaadmin/scripts/db_dump.sh >> /home/elenaadmin/logs/db_dump.log 2>&1
