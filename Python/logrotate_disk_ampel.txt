@@ -1,0 +1,9 @@
+/home/elenaadmin/logs/disk_ampel.log {
+    su elenaadmin elenaadmin
+    weekly
+    rotate 4
+    compress
+    delaycompress
+    missingok
+    notifempty
+}
